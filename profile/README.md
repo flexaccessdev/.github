@@ -6,7 +6,7 @@ Open-source tunneling and VPN utilities for reaching private networks — no pub
 
 | Tool | What it gives you | Platforms |
 |---|---|---|
-| **[ezvpn](https://flexaccess.dev/ezvpn/)** | An easy-setup VPN with IP routing to private subnets. The CLI and Windows app require elevated privileges. | CLI (Linux, macOS, Windows) · macOS / iOS · Windows · Android |
+| **[ezvpn](https://flexaccess.dev/ezvpn/)** | An easy-setup VPN with IP routing to private subnets. The CLI needs root or Administrator; the Windows app needs it only to install. | CLI (Linux, macOS, Windows) · macOS / iOS · Windows · Android |
 | **[flextunnel](https://flexaccess.dev/flextunnel/)** | A rootless split tunnel for private TCP services through local SOCKS5 / HTTP proxies or forwarded ports. Not a VPN, so it runs beside one. | CLI (Linux, macOS, Windows) · macOS / Windows tray app · iOS · Android |
 
 Both share one foundation: [flexaccess-keys](https://github.com/flexaccessdev/flexaccess-keys) for the ML-DSA-87 key format and [flexaccess-iroh](https://github.com/flexaccessdev/flexaccess-iroh) for the transport, relays, and failover.
